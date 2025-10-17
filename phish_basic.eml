@@ -1,0 +1,22 @@
+From: Support <support@secure-bank.example.com>
+To: you@example.org
+Subject: URGENT: Verify your account now
+Date: Fri, 17 Oct 2025 11:20:00 +0530
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+Dear Customer,
+
+We detected suspicious activity on your account and have temporarily limited some services. To avoid interruption, please verify your account immediately by visiting the link below:
+
+https://secure-bank.example.com/verify?session=ABCD1234
+
+If you do not verify within 24 hours, your account may be suspended.
+
+Sincerely,
+Customer Support
+Secure Bank
+
+---- Headers (simulated) ----
+Reply-To: no-reply@securebank-alerts.example.com
+Received: from unknown (HELO mail.example.com) (203.0.113.7)

@@ -1,0 +1,42 @@
+From: Billing Dept <billing@your-payments.example.com>
+To: you@example.org
+Subject: Invoice #INV-2025-211 — Payment required
+Date: Fri, 17 Oct 2025 12:05:00 +0530
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="sep123"
+
+--sep123
+Content-Type: text/plain; charset="utf-8"
+
+Hello,
+
+Please find your invoice attached. An image preview and a short confirmation call may be used to verify the payment. Click the link to view the invoice:
+
+https://your-payments.example.com/invoice/INV-2025-211
+
+If the link does not open, please copy-paste it into your browser.
+
+Regards,
+Billing Team
+Your Payments
+
+--sep123
+Content-Type: text/html; charset="utf-8"
+
+<html>
+  <body>
+    <p>Hello,</p>
+    <p>Please find your invoice attached. <a href="https://your-payments.example.com/invoice/INV-2025-211">View invoice</a></p>
+    <!-- image preview (simulated) -->
+    <img src="https://cdn.example-images.com/invoices/INV-2025-211/preview.jpg" alt="invoice preview" />
+  </body>
+</html>
+
+--sep123
+Content-Type: application/pdf; name="INV-2025-211.pdf"
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="INV-2025-211.pdf"
+
+JVBERi0xLjQKJaqrrK0KNCAwIG9iago8PC9UeXBlIC9QYWdl...
+(attachment payload truncated — create a harmless placeholder PDF locally if desired)
+--sep123--
